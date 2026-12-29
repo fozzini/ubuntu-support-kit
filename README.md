@@ -4,6 +4,8 @@
 
 🇫🇷 Un script Bash qui rassemble ce qu'un technicien support demande en premier : système, réseau, disques, pilotes, services, mises à jour et erreurs récentes.
 
+<p dir="rtl">🇸🇦 سكربت Bash واحد يجمع ما يطلبه مهندس الدعم أولًا: النظام، الشبكة، الأقراص، التعريفات، الخدمات، التحديثات وآخر الأخطاء.</p>
+
 ## Use
 
 Ubuntu 22.04 or later. Nothing to install.
